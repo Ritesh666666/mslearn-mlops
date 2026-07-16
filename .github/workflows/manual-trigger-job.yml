@@ -1,7 +1,9 @@
 name: Manually trigger an Azure Machine Learning job
 
-on:
-  workflow_dispatch:
+l_request:on:
+  workflow_dispatch: on:
+      workflow_dispatch:
+          pul
 
 jobs:
   train:
